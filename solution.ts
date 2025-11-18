@@ -65,7 +65,7 @@ const filterByRating = (items: Item[]): Item[] => {
 };
 
 
-// Problem 4
+// Problem 5
 
 type User = {
   id: number;
